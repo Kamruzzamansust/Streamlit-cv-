@@ -54,7 +54,7 @@ st.title("Welcome To My Portfolio !!")
 st.write("----")
 
 # Sidebar with picture
-st.sidebar.image(r"arif2.png",width = 4, use_column_width=True)
+st.sidebar.image("arif2.png", width="stretch")
 
 st.markdown("""
 <style>
